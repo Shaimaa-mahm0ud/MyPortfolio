@@ -64,11 +64,7 @@ export default function CertificateGallery({ items }: { items: Certificate[] }) 
             <div className={styles.large}>
               <Preview item={selected} />
             </div>
-            {selected.url && (
-              <a href={selected.url} target="_blank" rel="noopener noreferrer" className={styles.verify}>
-                Verify with the issuer
-              </a>
-            )}
+            
           </div>
         )}
       </dialog>
